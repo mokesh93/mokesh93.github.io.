@@ -4,203 +4,324 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mokesh P - Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Mokesh P — MCA Information Security & Management Services student at Jain University and Cyber Security Intern.">
+    <title>Mokesh P | Cyber Security Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-    <canvas id="matrix-canvas"></canvas>
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
 
     <header>
         <div class="container">
-            <nav>
-                <div class="logo">Mokesh P</div>
-                <ul class="nav-links">
+            <nav aria-label="Primary Navigation">
+                <a href="#home" class="logo">&lt;Mokesh_P /&gt;</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="nav-links">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="nav-links">
                     <li><a href="#about">About</a></li>
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#skills">Skills</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="container hero-content">
-            <h1>Mokesh P</h1>
-            <p class="hero-subtitle">Cyber Security Enthusiast</p>
-            <p style="max-width: 600px; margin: 0 auto; margin-bottom: 2rem;">
-                Aspiring to apply knowledge of ethical hacking, network security, and vulnerability assessment to
-                identify and mitigate risks.
-            </p>
-            <a href="#contact" class="btn">Get In Touch</a>
-
-            <div class="social-links">
-                <a href="https://linkedin.com/in/mokesh-ponnusamy" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:231cy030@gmail.com"><i class="fas fa-envelope"></i></a>
-                <a href="tel:+917604876054"><i class="fas fa-phone"></i></a>
-            </div>
-        </div>
-    </section>
-
-
-
-
-    <section id="about" class="container">
-        <h2 class="section-header">About Me</h2>
-        <div class="grid-2">
-            <div>
-                <h3>Career Objective</h3>
-                <p>To start my career as a penetration tester by applying my knowledge of ethical hacking, network
-                    security, and vulnerability assessment to identify and mitigate security risks while continuously
-                    improving my technical skills.</p>
-                <br>
-                <h3>Area of Interest</h3>
-                <ul style="color: var(--text-secondary); list-style: disc; margin-left: 1.5rem;">
-                    <li>Ethical hacking</li>
-                    <li>Bug hunting</li>
-                    <li>Digital forensics</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Education</h3>
-                <div class="card" style="margin-bottom: 1rem;">
-                    <div class="card-header">
-                        <h4>B.Sc. Computer Science (Cyber Security)</h4>
-                        <span class="date">2023 - 2026</span>
-                    </div>
-                    <p>Dr. N.G.P. Arts And Science College, Coimbatore</p>
-                    <p>Percentage: 69% (up to V semester)</p>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span>MCA (Information Security &amp; Management Services) @ Jain University</span>
                 </div>
-                <!-- 
-                <div class="card">
-                    <div class="card-header">
-                        <h4>HSC & SSLC</h4>
-                        <span class="date">2019 - 2022</span>
-                    </div>
-                    <p>Mahendra Matriculation Higher Secondary School</p>
-                </div>
-                -->
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="container">
-        <h2 class="section-header">Experience</h2>
-        <div class="card">
-            <div class="card-header">
-                <h3>Cyber Security Intern</h3>
-                <span class="date">21 Days</span>
-            </div>
-            <p style="color: var(--accent-color); margin-bottom: 1rem;">Prompt Infotech</p>
-            <ul style="color: var(--text-secondary); list-style: disc; margin-left: 1.5rem;">
-                <li>Gained exposure to real-world security practices.</li>
-                <li>Worked with Kali Linux tools such as Nmap and Metasploit for scanning and exploitation.</li>
-                <li>Practiced web application testing using Burp Suite for analysing and intercepting HTTP requests.
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <section id="projects" class="container">
-        <h2 class="section-header">Projects</h2>
-        <div class="grid-2">
-            <div class="card">
-                <h3>Malware Detection Mobile App</h3>
-                <p style="margin-top: 1rem;">
-                    Developed an Android-based malware scanner using SHA-256 hash-based detection.
+                <h1>Mokesh P</h1>
+                <p class="hero-subtitle">
+                    <span class="mono-prompt">&gt;_</span>
+                    <span id="typing-text">Cyber Security Enthusiast</span><span class="cursor">|</span>
                 </p>
-                <ul style="color: var(--text-secondary); list-style: disc; margin-left: 1.5rem; margin-top: 1rem;">
-                    <li>Integrated VirusTotal API for real-time cloud analysis.</li>
-                    <li>Implemented using Android Studio and Kotlin with a lightweight design.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="container">
-        <h2 class="section-header">Skills & Certifications</h2>
-        <div class="grid-2">
-            <div>
-                <h3>Technical Skills</h3>
-                <div class="skills-container" style="margin-top: 1.5rem;">
-                    <span class="skill-tag">Kali Linux</span>
-                    <span class="skill-tag">Wireshark</span>
-                    <span class="skill-tag">Burp Suite</span>
-                    <span class="skill-tag">Nmap</span>
-                    <span class="skill-tag">Metasploit</span>
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">Java (Basic)</span>
-                    <span class="skill-tag">MySQL</span>
+                <p class="hero-description">
+                    Pursuing my MCA in Information Security &amp; Management Services at Jain University and serving as a
+                    Cyber Security Intern at DG Interns Hub. Passionate about ethical hacking, network security, digital
+                    forensics, and security compliance.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn">Get In Touch</a>
+                    <a href="#certifications" class="btn btn-outline">View Certifications</a>
                 </div>
 
-                <h3 style="margin-top: 2rem;">Soft Skills</h3>
-                <div class="skills-container" style="margin-top: 1.5rem;">
-                    <span class="skill-tag">Problem Solving</span>
-                    <span class="skill-tag">Teamwork</span>
-                    <span class="skill-tag">Adaptability</span>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/mokesh-ponnusamy" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:231cy030@gmail.com" aria-label="Send Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+917604876054" aria-label="Call Phone"><i class="fas fa-phone"></i></a>
                 </div>
             </div>
-            <div>
-                <h3>Certifications</h3>
-                <div class="card" style="margin-bottom: 1rem;">
-                    <h4>Threat Analysis using Wireshark</h4>
-                    <p>Prompt Infotech PVT LTD</p>
+        </section>
+
+        <section id="about" class="container reveal">
+            <h2 class="section-header"><span class="section-index">01.</span> About Me</h2>
+            <div class="grid-2">
+                <div class="about-info">
+                    <div class="card">
+                        <h3>Career Objective</h3>
+                        <p>
+                            To build a strong career in penetration testing and information security by applying
+                            practical skills in ethical hacking, network analysis, digital forensics, and vulnerability
+                            assessment to identify and mitigate security risks while continuously advancing my technical
+                            and compliance knowledge.
+                        </p>
+
+                        <h3 class="mt-2">Areas of Interest</h3>
+                        <ul class="bullet-list">
+                            <li>Ethical Hacking &amp; Penetration Testing</li>
+                            <li>Bug Hunting &amp; Web App Security</li>
+                            <li>Digital Forensics &amp; Electronic Signature Examination</li>
+                            <li>Information Security &amp; Compliance Management</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="card" style="margin-bottom: 1rem;">
-                    <h4>Computer Networks and Internet Protocol</h4>
-                    <p>NPTEL (IIT Kharagpur)</p>
+
+                <div>
+                    <h3 class="sub-heading">Education</h3>
+                    <div class="timeline">
+                        <div class="card timeline-card">
+                            <div class="card-header">
+                                <div>
+                                    <h4>MCA – Information Security &amp; Management Services</h4>
+                                    <p class="institution">Jain University</p>
+                                </div>
+                                <span class="badge badge-active">Pursuing</span>
+                            </div>
+                            <p class="card-meta">Postgraduate specialization focused on enterprise information security,
+                                governance, risk management, and security services.</p>
+                        </div>
+
+                        <div class="card timeline-card">
+                            <div class="card-header">
+                                <div>
+                                    <h4>B.Sc. Computer Science (Cyber Security)</h4>
+                                    <p class="institution">Dr. N.G.P. Arts And Science College, Coimbatore</p>
+                                </div>
+                                <span class="date">2023 - 2026</span>
+                            </div>
+                            <p class="card-meta">Percentage: 69% (up to V semester)</p>
+                        </div>
+                    </div>
                 </div>
+            </div>
+        </section>
+
+        <section id="experience" class="container reveal">
+            <h2 class="section-header"><span class="section-index">02.</span> Experience</h2>
+            <div class="timeline">
+                <div class="card timeline-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>Cyber Security Intern</h3>
+                            <p class="company">DG Interns Hub</p>
+                        </div>
+                        <span class="badge badge-active">Current</span>
+                    </div>
+                    <ul class="bullet-list">
+                        <li>Gaining hands-on exposure to cyber security practices, governance, and compliance workflows.</li>
+                        <li>Participated in the <em>Cyber Security to Compliance</em> program (Nov 2026), exploring
+                            digital forensics and electronic signature examination.</li>
+                    </ul>
+                </div>
+
+                <div class="card timeline-card">
+                    <div class="card-header">
+                        <div>
+                            <h3>Cyber Security Intern</h3>
+                            <p class="company">Prompt Infotech</p>
+                        </div>
+                        <span class="date">21 Days</span>
+                    </div>
+                    <ul class="bullet-list">
+                        <li>Gained exposure to real-world security assessment practices.</li>
+                        <li>Worked with Kali Linux tools such as Nmap and Metasploit for network scanning and
+                            exploitation testing.</li>
+                        <li>Practiced web application security testing using Burp Suite for analyzing and intercepting
+                            HTTP requests.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container reveal">
+            <h2 class="section-header"><span class="section-index">03.</span> Projects</h2>
+            <div class="grid-2">
+                <div class="card project-card">
+                    <div class="card-header">
+                        <div class="project-icon"><i class="fas fa-shield-virus"></i></div>
+                        <div class="project-tags">
+                            <span class="mini-tag">Kotlin</span>
+                            <span class="mini-tag">Android Studio</span>
+                            <span class="mini-tag">VirusTotal API</span>
+                        </div>
+                    </div>
+                    <h3>Malware Detection Mobile App</h3>
+                    <p>
+                        Developed an Android-based malware scanner using SHA-256 hash-based detection to identify
+                        potentially malicious files on mobile devices.
+                    </p>
+                    <ul class="bullet-list">
+                        <li>Integrated the VirusTotal API for real-time cloud-based threat analysis.</li>
+                        <li>Implemented using Android Studio and Kotlin with a lightweight, user-friendly interface.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="container reveal">
+            <h2 class="section-header"><span class="section-index">04.</span> Skills</h2>
+            <div class="grid-2">
                 <div class="card">
-                    <h4>DCA with Tally Prime</h4>
-                    <p>CSC</p>
+                    <h3><i class="fas fa-terminal accent-icon"></i> Technical Skills</h3>
+                    <div class="skills-container">
+                        <span class="skill-tag">Kali Linux</span>
+                        <span class="skill-tag">Wireshark</span>
+                        <span class="skill-tag">Burp Suite</span>
+                        <span class="skill-tag">Nmap</span>
+                        <span class="skill-tag">Metasploit</span>
+                        <span class="skill-tag">Digital Forensics</span>
+                        <span class="skill-tag">Security &amp; Compliance</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java (Basic)</span>
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="contact" class="container">
-        <h2 class="section-header">Get In Touch</h2>
-        <div class="grid-2">
-            <div>
-                <p>I am currently looking for opportunities in Penetration Testing and Cyber Security. Feel free to
-                    reach out!</p>
-                <br>
-                <div class="contact-item">
-                    <i class="fas fa-envelope contact-icon"></i>
-                    <a href="mailto:231cy030@gmail.com">231cy030@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-phone contact-icon"></i>
-                    <a href="tel:+917604876054">+91 7604876054</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fab fa-linkedin contact-icon"></i>
-                    <a href="https://linkedin.com/in/mokesh-ponnusamy"
-                        target="_blank">linkedin.com/in/mokesh-ponnusamy</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-map-marker-alt contact-icon"></i>
-                    <span>Coimbatore, India</span>
+                <div class="card">
+                    <h3><i class="fas fa-user-shield accent-icon"></i> Soft Skills &amp; Focus</h3>
+                    <div class="skills-container">
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Adaptability</span>
+                        <span class="skill-tag">Vulnerability Assessment</span>
+                        <span class="skill-tag">Network Analysis</span>
+                        <span class="skill-tag">Risk Mitigation</span>
+                    </div>
                 </div>
             </div>
-            <!-- Optional simple form -->
-            <form style="display: flex; flex-direction: column; gap: 1rem;">
-                <input type="text" placeholder="Name"
-                    style="padding: 1rem; background: var(--card-bg); border: 1px solid #333; color: white; border-radius: 4px;">
-                <input type="email" placeholder="Email"
-                    style="padding: 1rem; background: var(--card-bg); border: 1px solid #333; color: white; border-radius: 4px;">
-                <textarea rows="5" placeholder="Message"
-                    style="padding: 1rem; background: var(--card-bg); border: 1px solid #333; color: white; border-radius: 4px;"></textarea>
-                <button class="btn" type="button">Send Message</button>
-            </form>
-        </div>
-    </section>
+        </section>
+
+        <section id="certifications" class="container reveal">
+            <h2 class="section-header"><span class="section-index">05.</span> Certifications</h2>
+            <div class="grid-3">
+                <div class="card cert-card">
+                    <div class="cert-top">
+                        <span class="cert-issuer">DG Interns Hub</span>
+                        <span class="date">Nov 2026</span>
+                    </div>
+                    <h4>Cyber Security to Compliance</h4>
+                    <p>Certificate of Participation exploring digital forensics and electronic signature examination
+                        (28th November 2026).</p>
+                </div>
+
+                <div class="card cert-card">
+                    <div class="cert-top">
+                        <span class="cert-issuer">NPTEL (IIT Kharagpur)</span>
+                        <span class="date">Jul–Oct 2025</span>
+                    </div>
+                    <h4>Ethical Hacking</h4>
+                    <p>12-week online certification course funded by MoE, Govt. of India (SWAYAM). Roll No:
+                        <code>NPTEL25CS142S1054300188</code>.</p>
+                </div>
+
+                <div class="card cert-card">
+                    <div class="cert-top">
+                        <span class="cert-issuer">NPTEL (IIT Kharagpur)</span>
+                        <span class="date">Jan–Apr 2025</span>
+                    </div>
+                    <h4>Computer Networks and Internet Protocol</h4>
+                    <p>12-week online certification course funded by MoE, Govt. of India (SWAYAM). Roll No:
+                        <code>NPTEL25CS15S1243604130</code>.</p>
+                </div>
+
+                <div class="card cert-card">
+                    <div class="cert-top">
+                        <span class="cert-issuer">Prompt Infotech PVT LTD</span>
+                        <span class="date">Workshop / Cert</span>
+                    </div>
+                    <h4>Threat Analysis using Wireshark</h4>
+                    <p>Hands-on packet capture, traffic inspection, and network threat analysis.</p>
+                </div>
+
+                <div class="card cert-card">
+                    <div class="cert-top">
+                        <span class="cert-issuer">CSC</span>
+                        <span class="date">Diploma</span>
+                    </div>
+                    <h4>DCA with Tally Prime</h4>
+                    <p>Diploma in Computer Applications &amp; Tally Prime.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container reveal">
+            <h2 class="section-header"><span class="section-index">06.</span> Get In Touch</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Let's Connect</h3>
+                    <p>
+                        I am currently pursuing my MCA in Information Security &amp; Management Services at Jain
+                        University and open to opportunities in Penetration Testing, Digital Forensics, and Cyber
+                        Security.
+                    </p>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope contact-icon"></i>
+                            <a href="mailto:231cy030@gmail.com">231cy030@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone contact-icon"></i>
+                            <a href="tel:+917604876054">+91 7604876054</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin contact-icon"></i>
+                            <a href="https://linkedin.com/in/mokesh-ponnusamy" target="_blank"
+                                rel="noopener noreferrer">linkedin.com/in/mokesh-ponnusamy</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt contact-icon"></i>
+                            <span>Coimbatore, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="card contact-form" novalidate>
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <label for="name" class="sr-only">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="sr-only">Email</label>
+                        <input id="email" name="email" type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="sr-only">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button class="btn" type="submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
@@ -209,7 +330,6 @@
     </footer>
 
     <script src="script.js"></script>
-
 </body>
 
 </html>
