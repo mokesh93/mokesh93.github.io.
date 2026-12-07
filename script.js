@@ -55,7 +55,7 @@ if (typingEl && !prefersReducedMotion) {
     const roles = [
         'Cyber Security Enthusiast',
         'MCA InfoSec & Management Services Student',
-        'Cyber Security Intern @ DG Interns Hub',
+        'VAPT, SOC Operations & IDS/SIEM',
         'Ethical Hacking & Digital Forensics'
     ];
     let roleIndex = 0;
