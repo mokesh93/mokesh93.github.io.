@@ -55,7 +55,7 @@ if (typingEl && !prefersReducedMotion) {
     const roles = [
         'Cyber Security Enthusiast',
         'MCA InfoSec & Management Services Student',
-        'VAPT, SOC Operations & IDS/SIEM',
+        'SOC Operations, IDS/SIEM & Network Security',
         'Ethical Hacking & Digital Forensics'
     ];
     let roleIndex = 0;
